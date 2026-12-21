@@ -6,6 +6,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E?logo=ros)
 ![SDK](https://img.shields.io/badge/Dobot%20SDK-v1.2-blue)
+![Balance IMU](https://img.shields.io/badge/Balance-IMU-13796F)
 ![Version](https://img.shields.io/badge/Version-v1.0-green)
 
 本工程是一个面向 ROS 2 Python 项目，用于展示 Dobot 四足机器人如何基于底层 IMU 姿态数据完成 roll/pitch 平衡补偿。

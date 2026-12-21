@@ -6,6 +6,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E?logo=ros)
 ![SDK](https://img.shields.io/badge/Dobot%20SDK-v1.2-blue)
+![Balance IMU](https://img.shields.io/badge/Balance-IMU-13796F)
 ![Version](https://img.shields.io/badge/Version-v1.0-green)
 
 This project is a ROS 2 Python project that demonstrates how the Dobot quadruped robot performs roll/pitch balance compensation based on low-level IMU attitude data.
